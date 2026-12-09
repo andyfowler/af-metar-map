@@ -8,8 +8,9 @@ two views:
   LIFR. Windy airports pulse slowly, dimming and recovering with a pause
   between pulses (from 15 kt, sustained or gust), deeper and quicker from
   25 kt. Thunderstorms and lightning flicker white.
-- **Temperature, 1 minute.** Gold through orange to red-orange above 0 °C;
-  ice cyan through blue to violet at or below it. The hard break at 0 °C shows
+- **Temperature, 1 minute.** Gold through orange to red above 0 °C (red
+  from 28 °C); ice cyan through blue and violet to magenta-purple at or below
+  it (from −28 °C). The hard break at 0 °C shows
   at a glance which places are freezing.
 
 Between the views, a soft-edged band of darkness sweeps across the state from
