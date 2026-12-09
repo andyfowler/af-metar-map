@@ -21,7 +21,7 @@ fi
 # The service replaces the old cron-driven metar.py. Never run both.
 ssh "$HOST" "set -e
   crontab -l >/dev/null 2>&1 && { crontab -l > ~/crontab.before-af-metar-map; crontab -r; echo 'removed old crontab (saved in ~/crontab.before-af-metar-map)'; } || true
-  sudo pkill -f '/metarmap/metar.py' || true
+  sudo pkill -f '[/]metarmap/metar[.]py' || true  # brackets: don't match this shell's own command line
   sudo cp $DIR/systemd/metarmap.service /etc/systemd/system/metarmap.service
   sudo systemctl daemon-reload
   sudo systemctl enable --quiet metarmap

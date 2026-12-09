@@ -13,8 +13,8 @@ if systemctl is-active --quiet metarmap 2>/dev/null; then
   sudo systemctl stop metarmap
 fi
 crontab -l > /tmp/metarmap-crontab.bak 2>/dev/null && crontab -r
-sudo pkill -f '/metarmap/metar.py' 2>/dev/null
-sudo pkill -f '/metarmap/pixelsoff.py' 2>/dev/null
+sudo pkill -f '[/]metarmap/metar[.]py' 2>/dev/null
+sudo pkill -f '[/]metarmap/pixelsoff[.]py' 2>/dev/null
 sleep 1
 
 sudo timeout 180 /usr/bin/python3 -m metarmap --preview >> "$LOG" 2>&1
