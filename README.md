@@ -52,6 +52,13 @@ and LED 47 `KMRS`→`KMBS` (Saginaw). LED 43 has no airport.
   passwords stay out of this repo.
 - Logs: `journalctl -u metarmap -f`. One line per fetch (which airports had
   no report or no category), and frame timing every 10 minutes.
+- **OS status:** fully updated on 2026-12-09 to Bullseye's last packages
+  (Debian 11 LTS ended August 2026; the Raspberry Pi kernel is frozen at
+  6.1.21). Nothing more will come, so the next step is a fresh install of
+  current 32-bit Raspberry Pi OS on a new card, with the LED libraries in a
+  virtual environment.
+- SSH is key-only (`/etc/ssh/sshd_config.d/10-key-only.conf`), with no root
+  login.
 - Python libraries were installed system-wide with `sudo pip3`
   (adafruit-circuitpython-neopixel, Adafruit-Blinka, rpi-ws281x).
 
