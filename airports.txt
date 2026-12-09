@@ -1,0 +1,55 @@
+# The light map: one line per LED, in strip order. Line order is the LED
+# index: the first airport is LED 0. NULL is an LED with no airport (dark).
+# Lines starting with # don't count; text after a # is a comment.
+# Never delete a line to drop an airport: change it to NULL, or every LED
+# after it shifts by one.
+KPCW  #  0  Port Clinton/Erie-Ottawa Arpt
+KTDZ  #  1  Toledo Executive Arpt
+KTTF  #  2  Monroe/Custer Arpt
+KDTW  #  3  Detroit/Metro Wayne Cnty
+KDET  #  4  Detroit/C Young Arpt
+KMTC  #  5  Selfridge ANGB
+KPHN  #  6  Port Huron/St Clair Cnty
+KD95  #  7  Lapeer/Dumont Arpt
+KFNT  #  8  Flint/Bishop Intl
+KOZW  #  9  Howell/Hardy Arpt  (was KONZ, a typo, until 2026-12-09)
+KPTK  # 10  Pontiac/Oakland Intl
+KVLL  # 11  Oakland-Troy Arpt
+KYIP  # 12  Detroit/Willow Run Arpt
+KARB  # 13  Ann Arbor Muni
+KADG  # 14  Adrian/Lenawee Cnty
+KJXN  # 15  Jackson Cnty
+KOEB  # 16  Coldwater/Branch Cnty
+KBTL  # 17  Battle Creek/Kellogg Fld Arpt
+KAZO  # 18  Kalamazoo Intl
+KHAI  # 19  Three Rivers Muni
+KEKM  # 20  Elkhart Muni
+KBEH  # 21  Benton Harbor/SW Michigan Rgnl
+KLWA  # 22  South Haven Rgnl
+KBIV  # 23  Holland/Tulip City Arpt
+KMKG  # 24  Muskegon Cnty Arpt
+KGRR  # 25  Grand Rapids Intl
+KY70  # 26  Ionia Cnty Arpt
+KLAN  # 27  Lansing/Capital City Arpt
+KAMN  # 28  Alma/Gratiot Communi
+KMOP  # 29  Mount Pleasant Muni
+KRQB  # 30  Big Rapids/Roben Hood Arpt
+KFFX  # 31  Fremont Muni
+KLDM  # 32  Ludington/Mason Cnty
+KMBL  # 33  Manistee/Blacker Arpt
+KCAD  # 34  Cadillac/Wexford Cnty
+KTVC  # 35  Traverse City/Cherry Capital Arpt
+KGOV  # 36  Grayling
+KBFA  # 37  Boyne Falls Arpt
+KCVX  # 38  Charlevoix Muni
+KMCD  # 39  Mackinac Isl Arpt
+KSLH  # 40  Cheboygan Cnty Arpt
+KPZQ  # 41  Rogers City/Presque Isle Arpt
+KAPN  # 42  Alpena Cnty Rgnl
+NULL  # 43  no airport
+KOSC  # 44  Wurtsmith
+KY31  # 45  West Branch Arpt
+KIKW  # 46  Midland/Barstow Fld
+KMBS  # 47  Saginaw Intl  (was KMRS, a typo, until 2026-12-09)
+KCFS  # 48  Tuscola Area Arpt
+KBAX  # 49  Bad Axe/Huron Cnty
